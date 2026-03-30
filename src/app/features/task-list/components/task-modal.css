@@ -1,0 +1,169 @@
+.modal-view h2,
+.modal-edit h2,
+.modal-delete h2 {
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.modal-body {
+  max-height: 50vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.detail-row {
+  margin-bottom: 16px;
+}
+
+.detail-row strong {
+  display: block;
+  color: #6c757d;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-row p {
+  margin: 0;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.urgency-badge {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.urgency-badge[data-urgency="baja"] {
+  background: #d4edda;
+  color: #155724;
+}
+
+.urgency-badge[data-urgency="media"] {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.urgency-badge[data-urgency="alta"] {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.urgency-badge[data-urgency="critica"] {
+  background: #dc3545;
+  color: #fff;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e9ecef;
+  flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-confirm {
+  flex: 1;
+  padding: 12px 18px;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-edit:hover,
+.btn-confirm:hover {
+  background: #34495e;
+  transform: translateY(-1px);
+}
+
+.btn-delete,
+.btn-cancel,
+.btn-delete-confirm {
+  flex: 1;
+  padding: 12px 18px;
+  border: 1px solid #dee2e6;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #f8f9fa;
+}
+
+.btn-delete {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-delete:hover {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn-delete-confirm {
+  background: #dc3545;
+  color: #fff;
+  border-color: #dc3545;
+}
+
+.btn-delete-confirm:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #34495e;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.modal-delete p {
+  color: #495057;
+  line-height: 1.6;
+  font-size: 1rem;
+}
